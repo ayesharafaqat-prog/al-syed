@@ -969,4 +969,70 @@ header.sticky > div > a:last-child {
   font-size: 14px;
   margin-top: 8px;
 }
+/* Mobile Overflow Fix */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  header.sticky > div {
+    padding: 12px 16px;
+  }
+
+  header.sticky strong {
+    font-size: 15px;
+  }
+
+  header.sticky small {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  header.sticky > div > a:last-child {
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+
+  .hero-split {
+    padding: 40px 16px 56px;
+    gap: 28px;
+  }
+
+  .hero-right,
+  .form-card,
+  .contact-card,
+  .course-card,
+  .portal-box {
+    padding: 22px 18px;
+  }
+
+  .tab-bar {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .tab-bar button {
+    width: 100%;
+  }
+
+  .cards-grid,
+  .portal-grid,
+  .admission-grid,
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portal-box li {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
 
